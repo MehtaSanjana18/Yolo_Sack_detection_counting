@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Model weights (optional - usually large)
+*.pt
+*.pth
+
+# Training runs
+runs/
+
+# Output videos
+predictions/
+output_video.mp4
+
+# Temporary files
+*.tmp
+*.bak
